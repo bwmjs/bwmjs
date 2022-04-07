@@ -1,0 +1,25 @@
+{
+  "name": "bwm",
+  "version": "1.0.0",
+  "description": "Blind Watermark Library",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bwmjs/bwmjs.git"
+  },
+  "keywords": [
+    "blind",
+    "watermark",
+    "盲水印",
+    "信息隐藏"
+  ],
+  "author": "JiJi <i@mmdjiji.com>",
+  "license": "GPLv3.0",
+  "bugs": {
+    "url": "https://github.com/bwmjs/bwmjs/issues"
+  },
+  "homepage": "https://github.com/bwmjs/bwmjs#readme"
+}
