@@ -1,25 +1,49 @@
 {
   "name": "bwm",
-  "version": "1.0.0",
-  "description": "Blind Watermark Library",
+  "version": "1.0.1",
+  "description": "Blind image watermarking for Node.js using Haar DWT, DCT, and SVD",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bwmjs/bwmjs.git"
   },
   "keywords": [
-    "blind",
     "watermark",
-    "盲水印",
-    "信息隐藏"
+    "blind-watermark",
+    "image",
+    "dwt",
+    "dct",
+    "svd"
   ],
   "author": "JiJi <i@mmdjiji.com>",
-  "license": "GPLv3.0",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/bwmjs/bwmjs/issues"
   },
-  "homepage": "https://github.com/bwmjs/bwmjs#readme"
+  "homepage": "https://github.com/bwmjs/bwmjs#readme",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src",
+    "examples/*.js",
+    "README_zh.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "ml-matrix": "^6.12.1",
+    "sharp": "^0.34.5"
+  }
 }
